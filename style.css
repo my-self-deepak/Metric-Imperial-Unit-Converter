@@ -1,0 +1,74 @@
+
+body {
+    margin-top: 0px;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background-color: #5F3BFD;
+    color: #fff;
+}
+
+h1 {
+    margin-top: 30px;
+}
+
+input {
+    margin: 20px 0px;
+    width: 100px;
+    height: 80px;
+    padding: 0px 15px;
+    box-sizing: border-box;
+
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+
+    color: #FFFFFF;
+    background-color: #5F3BFD;
+
+    border: 1px solid #b8a9fd;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* Remove number input arrows */
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Input focus effect */
+input:focus {
+    border: 2px solid #FFFFFF;
+    outline: 3px solid #8B72FF;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0 325px;
+}
+
+button {
+    margin-top: 25px;
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    color: #4B4B59;
+}
+
+.calculation-bar {
+    background-color: #F3F3F3;
+    color: #4B4B59;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.covertes {
+    background-color: #FFFFFF;
+    padding: 20px 10px;
+    margin: 20px 0px;
+}
