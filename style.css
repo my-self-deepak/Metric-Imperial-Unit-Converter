@@ -3,7 +3,7 @@ body {
     margin-top: 0px;
     font-family: 'Poppins', sans-serif;
     text-align: center;
-    background-color: #5F3BFD;
+    background-color: #0077b6;
     color: #fff;
 }
 
@@ -23,9 +23,9 @@ input {
     text-align: center;
 
     color: #FFFFFF;
-    background-color: #5F3BFD;
+    background-color: #0077b6;
 
-    border: 1px solid #b8a9fd;
+    border: 1px solid #eeeeee;
     border-radius: 8px;
     outline: none;
 }
@@ -40,7 +40,7 @@ input::-webkit-outer-spin-button {
 /* Input focus effect */
 input:focus {
     border: 2px solid #FFFFFF;
-    outline: 3px solid #8B72FF;
+    outline: 3px solid #59d8ff;
 }
 
 .btn {
@@ -61,14 +61,15 @@ button {
 
 .calculation-bar {
     background-color: #F3F3F3;
-    color: #4B4B59;
+    color: #ffffff;
     padding: 20px;
     margin-top: 20px;
     border-radius: 20px;
 }
 
 .covertes {
-    background-color: #FFFFFF;
+    background-color: #0077b6;
     padding: 20px 10px;
     margin: 20px 0px;
+    border-radius: 20px;
 }
